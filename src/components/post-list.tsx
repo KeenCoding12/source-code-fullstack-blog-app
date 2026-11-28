@@ -1,4 +1,3 @@
-import React from "react";
 import { useQuery } from "@tanstack/react-query";
 import { fetchPosts } from "../data";
 import { Link } from "react-router";
